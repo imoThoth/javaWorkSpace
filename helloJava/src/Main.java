@@ -10,7 +10,8 @@ public class Main {
        speci.put("amazon", 30000);
        speci.put("amazon", 30000);
        speci.put("donkey", 39000);
-
+        speci.put("newSpec", 39000);
 
     }
+
 }
