@@ -1,0 +1,27 @@
+What Are Design Patterns -
+    A way of writing code which is flexible, re-usable and maintainable
+    Design patterns are best practice solutions to generally occurring design problems
+    Design patterns are not complete code, but a behavioural.template which can be applied to a specific problem.
+
+    Design Patterns can be broken down into four essential elements
+     o Pattern Name
+     o Problem
+     o Solution
+     o Result
+
+     Category of Design Pattern -
+
+     o Creational Design Patterns - Focuses on Object Creation Mechanisms(Singleton, Factory)
+        Allows for objects to be created while hiding the creating logic, instead of using a raw (new) instantiation
+        Flexibility on who creates an object, how it is created and when it is created. Perfect for memory?
+
+        [Abstract Factory, Builder, Factory Method, Prototype, Singleton]
+
+     o Structural Design Patterns - Focuses on Object Composition and Relationship, to form larger objects/structures (structural.adapter.Adapter, Composite)
+        Ensures if one parts of a system changes, the entire system doesn't change with it
+
+        [structural.adapter.Adapter, Bridge, Composite, Decorator, Facade, Flyweight, Proxy]
+
+     o Behavioural Design Patterns - Focuses on Communication and Responsibility Between Objects(Observer, Strategy)
+
+        [Chain of Responsibility, Command, Interpreter, Iterator, Mediator, Memento, Observer, State, Strategy, Template Method, Visitor]

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<smooks-resource-list xmlns="https://www.smooks.org/xsd/smooks-2.0.xsd"
+                      xmlns:smooks-edi="https://www.smooks.org/xsd/smooks/edi-2.0.xsd">
+
+    <!-- ✅ Correct EDIFACT reader -->
+    <resource-config selector="stream">
+        <resource type="smooks-edi:reader"/>
+        <param name="mappingModel">org.milyn.edi.unedifact.d97a.INVOIC</param>
+    </resource-config>
+
+    <!-- ✅ Your template logic -->
+    <resource-config selector="org.xml.sax.Document">
+        <resource type="freemaker">
+                INCIDENT=${INVOIC.BGM.D_1004}
+                DATE=${INVOIC.DTM[0].C507.D_3039}
+                REPORTER=${INVOIC.NAD[0].C082.D_3039}
+        </resource>
+    </resource-config>
+
+</smooks-resource-list>

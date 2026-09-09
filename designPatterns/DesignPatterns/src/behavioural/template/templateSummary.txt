@@ -1,0 +1,27 @@
+Pattern Name - Template
+Problem -
+    Generic -
+        Removes the need of code duplication by allowing a sub class
+        to choose which methods they want to implement from the parent class
+        Useful when class share same method but different implementation
+
+    Real Life -
+        Imagine a building a house. The steps to build each house is the
+        same[foundation, walls, roof], but each house will have different
+        materials which need different implementation.
+        A behavioural.template method allows us to create a behavioural.template parent class which
+        all subclass can implement methods from
+
+    CoffeeShop Example -
+
+
+Benefits -
+    Promotes code re-usability
+    Enhances flexibility with the use of sub-classes
+    Consistent structure across implementation
+    Simplify code maintenance by centralizing common logic
+
+Disadvantages -
+    Complex codebase due to increase in size of classes and methods
+    Overriding methods, may leads to code base harder to understand and maintain
+    Introduces rigidity in sub-classes, which will be harder to change

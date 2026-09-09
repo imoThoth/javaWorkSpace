@@ -1,0 +1,24 @@
+Process - Unit of execution which has its own memory space
+
+Each application/process has its own memory space called a heap.
+Heaps are not shared, and each process runs on its own heap.
+A process can have mutliple threads within it
+
+Thread - Single Unit of execution within a process
+         Each process can have multiple threads
+         Every thread created by a process, shares that process memory space/heap
+
+        Thread implements the Runnable Interface, this is where the run() method comes from
+        Thread can be constructed with no arguments?
+        Thread can be constructed by passing a runnable instance?
+        Each instance of a thread contains a state? why?
+
+        Thread Priority, going from 1 - 10. Low = 1. High = 10.
+        High priority have better chance of being scheduled by thread scheduler
+
+
+ThreadStack - Memory a single thread will have access to
+
+Concurrency - Application doing more than one thing at a time
+              Allows part of an application to execute tasks independently
+              One task doesn't have to finish for another to start

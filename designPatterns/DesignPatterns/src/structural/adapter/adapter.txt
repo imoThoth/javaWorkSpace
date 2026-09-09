@@ -1,0 +1,20 @@
+Pattern Name - Adapter
+Problem -
+Generic Example -:
+    Address the issue between a class and objects. When existing classes have useful behaviours, but interfaces do not match
+    an structural.adapter class can be used to bridge the gap between objects.
+
+Real Life Example -:
+    You have a smartphone with usb-c, and need to connect smart-phone to a device which uses micro-USB/usb-b cable.
+    To fix this issue, you buy an structural.adapter, which has a micro-usb tail on one end, and a hole for usb c on the other.
+
+Coffee Shop Example -:
+
+Result -
+       Benefits -
+                    Reusability of existing classes without need of creating new classes.
+                    Adheres to Open-Close Principle [Classes available for extension, closed for modification]
+
+       Disadvantages -
+                        Reduces performance if overused
+                        Adds extra layer of abstraction to class

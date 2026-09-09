@@ -1,0 +1,8 @@
+New - A thread has not started
+Runnable - A thread executing in jvm
+Blocked - Blocked waiting for monitor lock
+Waiting - Waiting indefinitely for another thread to perform an action
+Timed_Waiting - Waiting for another thread to perform an action, up until a specific/specified time
+Terminated - A thread has exited
+
+Thread Context Switch/Switching - The time it takes the jvm to switch from one thread to another thread

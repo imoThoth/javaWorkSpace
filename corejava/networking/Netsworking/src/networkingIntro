@@ -1,0 +1,16 @@
+What is a network -:
+   A group of interconnected computers/electronics which are able to communicate with each other and share resources
+
+Java networking uses the concept of sockets.
+SocketConnection - Identify an endpoint within a network
+       - allows for a computer to serve many clients at once using ports
+       - computer/server listens to port until a network connects to it
+       - socket communication takes place over a protocol
+
+IP (Internet Protocol) - TODO- read up on IP (page 1168 and onwards text)
+
+
+
+
+Channels offer a robust way of communicating with different "interconnected" device
+eg- HTTP clients, WebSockets to establish connections between browser and server - bidirectional communication

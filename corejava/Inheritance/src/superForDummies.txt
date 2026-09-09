@@ -1,0 +1,13 @@
+The super keyword is used to differentiate between the parent class
+
+Classes derived from other classes are called, derived, extended, sub or child class.
+Class from which subclasses are created are called, parent, base or super class
+
+Except object, every class has one and only one direct parent class
+-In the absence of any base classes, the class is a subclass of object
+
+A subclass does not inherit the private members of its parent class
+- unless the private member is referenced by a public member of the class
+- Nested classes have access to all private members
+    o Public or Protected nested classes inherited by a subclass
+      can access all private members of the class indirectly

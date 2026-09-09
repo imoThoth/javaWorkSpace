@@ -1,0 +1,10 @@
+Pieces - King, Pawn, Queen, Bishop, Rook, Knight
+ - Pieces can be white or black
+ - Pieces can move
+ - Pieces can be captured
+
+Board - 64 squares
+      - 32 white, 32 black
+      - Contains rows and colums
+          - 8 x 8
+      -8 x 8 grid

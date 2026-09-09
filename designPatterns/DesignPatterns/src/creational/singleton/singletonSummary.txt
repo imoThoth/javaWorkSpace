@@ -1,0 +1,21 @@
+Pattern Name - Singleton Design
+    Problem
+        Generic Problem -:
+            Ensures a class can only be one way off instantiating a class
+            Ensures only one object of that class exists at any point in time
+
+        Real Life Problem -:
+            Imagine a government agency which has all the records for its citizens
+            there can only be one of this agency, and if it is duplicated all records are also duplicated
+
+
+Benefits -
+    Controlled access to sole instance
+    Reduce namespace pollution by using a single instance
+    Useful for configurating actions across the system etc. Logging
+
+Trade Off -
+    Introduces Global States
+    Static variables make unit testing difficult
+    Potential for resource contention if singleton is accessed by multiple threads simultanenously
+    May lead to hidden dependencies across system

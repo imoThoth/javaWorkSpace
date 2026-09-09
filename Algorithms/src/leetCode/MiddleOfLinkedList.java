@@ -17,6 +17,9 @@ public class MiddleOfLinkedList {
 
     public static void main(String[] args) {
 
+        String title = "Sherlock Holmes";
+        String formatedTitle = title.replaceAll(" ", "+");
 
+        System.out.println(formatedTitle);
     }
 }

@@ -1,0 +1,20 @@
+Name - Iterator
+Problem
+    Generic -
+        Access elements within a collection object sequentially without exposing how object are stored
+
+    Real Life -
+        Imagine a playlist of songs on a music player. You need to play songs one by one, skips songs etc..
+        without knowing the internal structure of how the songs are stored.
+        Iterator pattern provides a way to solve this issue
+
+Benefits -
+    Simplifies traversal of complex objects
+    Promotes Single Responsibility Principle by separating collection data structure from traversal
+    Enhances flexibility by allowing the collection and traversal code to change independently
+    Provides uniform interface for traversing different types of collection
+
+Trade Off -
+    Introduce additional complexity and overheads
+    Requires additional classes and interface increasing the codebase
+    May not be suitable for collections that are frequently modified during iteration

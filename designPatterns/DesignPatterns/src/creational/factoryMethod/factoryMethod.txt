@@ -1,0 +1,22 @@
+Pattern Name - Factory Method
+Problem -
+    Generic Example -:
+        Allows for the creation of an object without specifying object class
+        Useful when object type is not known until run time
+               when creation logic is complex and needs to be centralized
+
+    Real Life Example -:
+        In a company different types of employees are hired based on needed criteria
+        When adding employee to the company database, we want to be able to choose which type of employee object is being created
+
+    Coffee Shop Example -:
+
+
+Benefits -
+    Promotes usability and flexibility when creating objects
+    Allows new type of objects to be created without changing code-base
+    Open/Close principle, classes are open for extension but closed for modification
+
+Disadvantages -
+    Increase in code-base, by adding a lot of small classes which can be hard to manage
+    Requires careful design to ensure it is implemented and used correctly

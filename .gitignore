@@ -1,0 +1,41 @@
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Java compiled files
+*.class
+
+# Build output
+out/
+target/
+build/
+
+# Gradle
+.gradle/
+
+# Maven
+.mvn/timing.properties
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Spring Boot
+spring-shell.log
+
+# Environment / secrets
+.env
+.env.*
+application-local.properties
+application-local.yml
+application-local.yaml

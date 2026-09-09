@@ -1,0 +1,21 @@
+Java delegates opening of file to OS File System
+-Check if file exists
+-If file exist, check if user or process has permission to accept file
+-if permission enabled, retrieve file metadata and file descriptor is allocated.
+Descriptor is a handle to the opened file
+-Entry is made in file table or file control block table of OS to track opened file
+-If file is locked, memory allocated by OS to cache all/part of file contents
+to optimize read and write operations
+
+
+Finally Clause
+- Primarily used to open/close connections, release locks and free up resources
+- Clause ensures that the block runs even if an exception exists
+- try with resources is a better approach than using finally clause
+
+File Handle - Reference to file that is used by OS to keep track of the file
+FIle Resource - Data from te file, stored on disk, can be accessed by OS and other applications
+
+What is the difference between Path and File
+-File is for backward compatibility
+-Files and Path for new features. Supports asynchronous files. Better File Locking.
